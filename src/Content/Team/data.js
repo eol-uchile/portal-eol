@@ -33,6 +33,14 @@ export const team_members_data = {
             }
         },
         {
+            'name'          : 'Camila Latapiat Vilches',
+            'position'      : 'Encargada SGC Otec-VTI',
+            'image'         : "/images/team/D_Cami.jpg",
+            'links'         : {
+                'linkedin'  : 'https://www.linkedin.com/in/camila-latapiat-vilches'
+            }
+        },
+        {
             'name'          : 'Paulina Gatica M.',
             'position'      : 'Líder de Producción',
             'image'         : "/images/team/G_Paulina.jpg",
