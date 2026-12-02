@@ -33,7 +33,7 @@ export const team_members_data = {
             }
         },
         {
-            'name'          : 'Camila Latapiat Vilches',
+            'name'          : 'Camila Latapiat V.',
             'position'      : 'Encargada SGC Otec-VTI',
             'image'         : "/images/team/D_Cami.jpg",
             'links'         : {
@@ -89,7 +89,7 @@ export const team_members_data = {
             }
         },
         {
-            'name'          : 'Juan Guzmán L',
+            'name'          : 'Juan Guzmán L.',
             'position'      : 'Audiovisualista',
             'image'         : "/images/team/AV_Juan.jpg",
             'links'         : {
